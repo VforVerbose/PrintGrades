@@ -9,18 +9,21 @@ package printgrades;
  * @author sivagamasrinivasan
  */
 public class Grades {
-  public void gradeDetail(String code)
+    public enum StudenGrades{
+        APLUS,A,B,C;
+    }
+  public void gradeDetail(StudenGrades code)
 {
-  switch(code.toUpperCase())
+  switch(code)
         {
-        case "A+": System.out.println("EXCELLENT");
+        case APLUS: System.out.println("EXCELLENT");
         break;
-        case "A": System.out.println("VERY GOOD");
+        case A: System.out.println("VERY GOOD");
         break;
-        case "B":
+        case B:
         System.out.println("GOOD");
         break;
-        case "C": 
+        case C: 
             System.out.println("SATISFACTORY");
         break;
         default:

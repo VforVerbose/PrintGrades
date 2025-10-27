@@ -5,7 +5,7 @@
 package printgrades;
 
 import java.util.Scanner;
-
+import printgrades.Grades.StudenGrades;
 /**This class takes String input grade code a+,a,b,c from user 
  * and calls method gradeDetail to print the 
  * grades: Excellent,Very good,Good and Satisfactory.
@@ -24,10 +24,13 @@ public class PrintGrades {
     public static void main(String[] args) 
       {
     Scanner in =new Scanner(System.in);
-    System.out.println("Enter the student grade code (a+,a,b+,c) in string");
-    String code = in.next();
+    System.out.println("Enter the student grade code (aplus,a,b+,c) in string");
+    String code = in.next().toUpperCase();
     Grades t= new Grades();
-    t.gradeDetail(code); 
+//    t.gradeDetail(code); 
+    StudenGrades myGrade = StudenGrades.valueOf(code);
+          System.out.println("Student Grade is: ");
+          t.gradeDetail(myGrade);
     }  // TODO code application logic here
     
    
